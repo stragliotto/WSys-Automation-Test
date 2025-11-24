@@ -1,0 +1,10 @@
+{
+  "cliforSelecionado": {
+    "busca": "sorriso",
+    "valorEsperado": "0000000005 - WSYS - SORRISO"
+  },
+  "cliforDigitado": {
+    "texto": "TBI sorriso",
+    "valorEsperado": "TBI sorriso"
+  }
+}

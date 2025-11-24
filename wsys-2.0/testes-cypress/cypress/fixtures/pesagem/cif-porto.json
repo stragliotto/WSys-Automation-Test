@@ -1,0 +1,15 @@
+ {
+  "placa": "AUTOPES",
+  "pesoBruto": "1001",
+  "pesoTara": "1",
+  "uf": "MT - MATO GROSSO",
+  "transgenia": "Convencional",
+  "tipoPesagem": "RECEBIMENTO DE GRAOS",
+  "movimento": "COMPRA CIF PORTO - AVULSO",
+  "produto": "0000001 - SOJA",
+  "operacaoSimbolica": "CIF Porto",
+  "cidadeDestino": "3548500 - SANTOS - SP",
+  "localIndex": 0,
+  "cliente": "idecio angelo",
+  "rateio": "1000"
+}

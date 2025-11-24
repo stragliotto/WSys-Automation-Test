@@ -1,0 +1,23 @@
+{
+  "tipoMovimento": "E",
+  "produto": "SOJA",
+  "finalidade": "Exportação",
+  "tipoContrato": "Fixo Futuro",
+  "moeda": "BRL",
+  "empresa": "0009",
+  "safra": "2425",
+  "quantidade": "10000",
+  "tipoFrete": "CIF Porto",
+  "cidadeOrigem": {
+    "textoBusca": "sorriso",
+    "nomeLista": "SORRISO"
+  },
+  "valorProposto": "12000",
+  "cliente": {
+    "nomeBusca": "idecio angelo",
+    "codigoLista": "0000000095"
+  },
+  "negociadorIndex": 0,
+  "regiaoIndex": 2,
+  "tipoEntrega": "RE"
+}

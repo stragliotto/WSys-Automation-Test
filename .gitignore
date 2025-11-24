@@ -1,0 +1,54 @@
+# Node
+node_modules/
+dist/
+.env
+.env.local
+.env.*.local
+
+# Cypress output
+cypress/videos/
+cypress/screenshots/
+cypress/downloads/
+cypress/logs/
+cypress/evidencias/
+cypress/results/
+cypress/fixtures/usuarios.json
+
+# Caminho real no projeto
+wsys-2.0/testes-cypress/videos/
+wsys-2.0/testes-cypress/screenshots/
+wsys-2.0/testes-cypress/logs/
+wsys-2.0/testes-cypress/downloads/
+wsys-2.0/testes-cypress/evidencias/
+wsys-2.0/testes-cypress/results/
+wsys-2.0/testes-cypress/cypress/fixtures/usuarios.json
+wsys-2.0/testes-cypress/cypress/videos/
+wsys-2.0/testes-cypress/cypress/screenshots/
+wsys-2.0/testes-cypress/cypress/logs/
+wsys-2.0/testes-cypress/cypress/downloads/
+wsys-2.0/testes-cypress/cypress/evidencias/
+wsys-2.0/testes-cypress/cypress/results/
+wsys-2.0/testes-cypress/cypress/fixtures/usuarios.json
+
+# Arquivos gerados em tempo de execução
+*.log
+*.mp4
+*.png
+*.jpg
+*.jpeg
+*.pdf
+*.xlsx
+*.xls
+*.tmp
+
+# Sistemas operacionais
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# GitHub Codespaces e VSCode
+.vscode/
+*.code-workspace
+
+# Arquivo de exemplo
+usuarios.json.example

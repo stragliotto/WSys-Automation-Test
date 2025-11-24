@@ -1,0 +1,15 @@
+{
+  "produto": "ALGODÃO",
+  "safra": "2425",
+  "moeda": "BRL",
+  "tipoContrato": "Fixo Futuro",
+  "empresa": "705",
+  "quantidade": "10000",
+  "valorProposto": "12000",
+  "finalidade": "Exportação",
+  "cidadeOrigem": { "textoBusca": "sorriso", "nomeLista": "SORRISO" },
+  "cliente": { "nomeBusca": "idecio angelo", "codigoLista": "10993" },
+  "negociadorIndex": 0,
+  "regiaoIndex": 2,
+  "componenteMercado": "COMPRA ALGODÃO - BRL - FIXO"
+} 

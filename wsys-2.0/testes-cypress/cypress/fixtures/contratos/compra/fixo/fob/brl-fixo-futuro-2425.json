@@ -1,0 +1,15 @@
+{
+  "produto": "SOJA",
+  "safra": "2425",
+  "moeda": "BRL",
+  "tipoContrato": "Fixo Futuro",
+  "empresa": "0009",
+  "quantidade": "10000",
+  "valorProposto": "12000",
+  "finalidade": "Exportação",
+  "cidadeOrigem": { "textoBusca": "sorriso", "nomeLista": "SORRISO" },
+  "cliente": { "nomeBusca": "idecio angelo", "codigoLista": "0000000095" },
+  "negociadorIndex": 0,
+  "regiaoIndex": 2,
+  "componenteMercado": "informar o componente mercado aqui"
+}
